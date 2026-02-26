@@ -355,7 +355,7 @@ done
 ```
 
 ##### Shell的for循环，第二种写法
-
+((...)) 是 Bash 的 算术扩展（Arithmetic Expansion）语法，它内部会自动进行整数计算，并且可以安全地使用变量名、运算符等。
 ```
 for ((i=0; i<5; i++)); do
     echo "i="$i
